@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مقارنة بين أنواع الطاقة | المستقبل الأخضر</title>
+  <link rel="stylesheet" href="css.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <div id="progressBar"></div>
+  <button id="scrollTopBtn" title="للأعلى">↑</button>
+  <div class="overlay"></div>
+
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-text">المستقبل الأخضر<span>الطاقة البديلة</span></div>
+        </a>
+        <div class="nav-toggle">☰</div>
+        <nav class="nav">
+          <a href="index.html"      class="nav-link">الرئيسية</a>
+          <a href="about.html"      class="nav-link">استكشف الطاقة</a>
+          <a href="Egypt.html"      class="nav-link">الطاقة في مصر</a>
+          <a href="comparison.html" class="nav-link">مقارنة الطاقة</a>
+          <a href="services.html"   class="nav-link">لقاء المشرف</a>
+        </nav>
+        <div class="header-cta">
+          <a href="about.html" class="btn btn-primary">ابدأ الاستكشاف</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-grid-overlay"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <span class="hero-overline">⚖️ تحليل شامل</span>
+          <h1>مقارنة بين <span>الطاقة المتجددة وغير المتجددة</span></h1>
+          <p class="hero-text">
+            تعرف على الفرق الحقيقي بين مصادر الطاقة من حيث الاستدامة،
+            التكلفة، التأثير البيئي، ومستقبل كل منها.
+          </p>
+          <div class="hero-buttons">
+            <a href="#comparison" class="btn btn-primary btn-lg">شوف المقارنة</a>
+            <a href="#verdict" class="btn btn-outline-light btn-lg">النتيجة النهائية</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-svg-container">
+            <svg viewBox="0 0 460 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="460" height="360" rx="24" fill="#0A1628"/>
+              <!-- VS Split design -->
+              <!-- Left side - Green (Renewable) -->
+              <rect x="0" y="0" width="220" height="360" rx="24" fill="rgba(46,125,50,0.15)"/>
+              <!-- Right side - Gray (Non-renewable) -->
+              <rect x="240" y="0" width="220" height="360" rx="24" fill="rgba(96,96,96,0.15)"/>
+              <!-- VS text -->
+              <text x="230" y="195" text-anchor="middle" fill="white" font-size="28" font-weight="bold" font-family="sans-serif">VS</text>
+              <line x1="230" y1="40" x2="230" y2="320" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" stroke-dasharray="6 4"/>
+              <!-- Left: Solar panel icon -->
+              <rect x="55" y="80" width="110" height="70" rx="6" fill="#0D47A1" opacity="0.9"/>
+              <line x1="55" y1="106" x2="165" y2="106" stroke="#1565C0" stroke-width="1.5" opacity="0.5"/>
+              <line x1="55" y1="128" x2="165" y2="128" stroke="#1565C0" stroke-width="1.5" opacity="0.5"/>
+              <line x1="92" y1="80" x2="92" y2="150" stroke="#1565C0" stroke-width="1.5" opacity="0.5"/>
+              <line x1="128" y1="80" x2="128" y2="150" stroke="#1565C0" stroke-width="1.5" opacity="0.5"/>
+              <!-- Sun rays to panel -->
+              <circle cx="110" cy="55" r="15" fill="#F9A825" opacity="0.8"/>
+              <line x1="110" y1="72" x2="110" y2="80" stroke="#F9A825" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+              <!-- Left labels -->
+              <text x="110" y="175" text-anchor="middle" fill="#4CAF50" font-size="13" font-family="sans-serif" font-weight="600">طاقة متجددة ♻️</text>
+              <text x="110" y="200" text-anchor="middle" fill="rgba(76,175,80,0.8)" font-size="10" font-family="sans-serif">✓ نظيفة</text>
+              <text x="110" y="218" text-anchor="middle" fill="rgba(76,175,80,0.8)" font-size="10" font-family="sans-serif">✓ لا تنفد</text>
+              <text x="110" y="236" text-anchor="middle" fill="rgba(76,175,80,0.8)" font-size="10" font-family="sans-serif">✓ صديقة للبيئة</text>
+              <text x="110" y="254" text-anchor="middle" fill="rgba(76,175,80,0.8)" font-size="10" font-family="sans-serif">✓ تكلفة أقل مستقبلاً</text>
+              <!-- Right: Oil barrel / factory -->
+              <rect x="295" y="95" width="50" height="70" rx="8" fill="#546E7A"/>
+              <ellipse cx="320" cy="95" rx="25" ry="8" fill="#607D8B"/>
+              <ellipse cx="320" cy="165" rx="25" ry="8" fill="#455A64"/>
+              <!-- Smoke from factory -->
+              <circle cx="310" cy="75" r="10" fill="#424242" opacity="0.5"/>
+              <circle cx="325" cy="60" r="13" fill="#424242" opacity="0.4"/>
+              <circle cx="315" cy="45" r="9"  fill="#424242" opacity="0.3"/>
+              <circle cx="330" cy="48" r="11" fill="#424242" opacity="0.25"/>
+              <!-- Right labels -->
+              <text x="350" y="175" text-anchor="middle" fill="#B0BEC5" font-size="13" font-family="sans-serif" font-weight="600">طاقة غير متجددة ⛽</text>
+              <text x="350" y="200" text-anchor="middle" fill="rgba(244,67,54,0.8)" font-size="10" font-family="sans-serif">✗ تلوث عالي</text>
+              <text x="350" y="218" text-anchor="middle" fill="rgba(244,67,54,0.8)" font-size="10" font-family="sans-serif">✗ تنفد</text>
+              <text x="350" y="236" text-anchor="middle" fill="rgba(244,67,54,0.8)" font-size="10" font-family="sans-serif">✗ انبعاثات كربونية</text>
+              <text x="350" y="254" text-anchor="middle" fill="rgba(244,67,54,0.8)" font-size="10" font-family="sans-serif">✗ تكلفة أعلى</text>
+              <!-- Winner badge -->
+              <rect x="60" y="280" width="100" height="30" rx="15" fill="rgba(76,175,80,0.3)" stroke="#4CAF50" stroke-width="1.5"/>
+              <text x="110" y="300" text-anchor="middle" fill="#4CAF50" font-size="11" font-family="sans-serif" font-weight="700">🏆 الفائز</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TYPE CARDS -->
+  <section class="section section-white fade-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="overline">ما الفرق بين النوعين؟</span>
+        <h2>تصنيف مصادر الطاقة</h2>
+        <p>تنقسم مصادر الطاقة إلى نوعين رئيسيين يختلفان اختلافاً جوهرياً.</p>
+      </div>
+      <div class="cards-grid" style="grid-template-columns:1fr 1fr;max-width:800px;margin:0 auto">
+        <div class="energy-card" style="border-top:4px solid #4CAF50">
+          <div class="card-icon" style="background:linear-gradient(135deg,#E8F5E9,#C8E6C9)">
+            <span style="font-size:2rem">♻️</span>
+          </div>
+          <h3>الطاقة المتجددة</h3>
+          <p>مصادر طبيعية لا تنفد مثل الشمس والرياح والمياه، وهي صديقة للبيئة وتنتج انبعاثات قليلة جداً.</p>
+        </div>
+        <div class="energy-card" style="border-top:4px solid #EF5350">
+          <div class="card-icon" style="background:linear-gradient(135deg,#FAFAFA,#ECEFF1)">
+            <span style="font-size:2rem">⛽</span>
+          </div>
+          <h3>الطاقة غير المتجددة</h3>
+          <p>تعتمد على الوقود الأحفوري مثل الفحم والبترول والغاز الطبيعي، وهي مصادر محدودة وتسبب تلوثاً بيئياً.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABLE -->
+  <section id="comparison" class="section section-cream fade-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="overline">مقارنة تفصيلية</span>
+        <h2>جدول المقارنة الشامل</h2>
+        <p>نظرة متكاملة على الفروق الجوهرية بين النوعين.</p>
+      </div>
+      <div class="comparison-table">
+        <table class="energy-table">
+          <thead>
+            <tr>
+              <th>المعيار</th>
+              <th>✅ الطاقة المتجددة</th>
+              <th>❌ الطاقة غير المتجددة</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>المصدر</td><td>الشمس، الرياح، المياه، الحرارة الجوفية</td><td>الفحم، البترول، الغاز الطبيعي</td></tr>
+            <tr><td>الاستدامة</td><td>لا تنفد أبداً</td><td>تنفد مع الوقت</td></tr>
+            <tr><td>التأثير البيئي</td><td>انبعاثات منخفضة جداً</td><td>تلوث وانبعاثات كربونية عالية</td></tr>
+            <tr><td>التكلفة الأولية</td><td>مرتفعة نسبياً</td><td>منخفضة نسبياً</td></tr>
+            <tr><td>التكلفة على المدى الطويل</td><td>أقل بكثير</td><td>أعلى بسبب الوقود المستمر</td></tr>
+            <tr><td>الأمان</td><td>أكثر أماناً</td><td>مخاطر تسرب وانفجارات</td></tr>
+            <tr><td>الاعتمادية</td><td>تعتمد على الطبيعة</td><td>إنتاج مستمر ومتحكم فيه</td></tr>
+            <tr><td>مستقبلها</td><td>متنامٍ بسرعة كبيرة</td><td>آخذ في التراجع</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERDICT -->
+  <section id="verdict" class="section section-dark fade-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="overline">النتيجة</span>
+        <h2>أيهم أفضل للمستقبل؟</h2>
+        <p>تشير الدراسات العالمية إلى أن الطاقة المتجددة هي الخيار الأمثل لتحقيق الاستدامة البيئية والاقتصادية.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-icon"><i class="fa-solid fa-leaf" style="color:#fff;font-size:1.5rem"></i></div>
+          <h4>بيئة أنظف</h4>
+          <p>تقليل الاحتباس الحراري والتلوث بشكل كبير وملموس.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fa-solid fa-piggy-bank" style="color:#fff;font-size:1.5rem"></i></div>
+          <h4>تكلفة أقل مستقبلاً</h4>
+          <p>لا تعتمد على شراء الوقود، تكلفة التشغيل أقل بكثير.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fa-solid fa-arrows-spin" style="color:#fff;font-size:1.5rem"></i></div>
+          <h4>استقرار طويل الأمد</h4>
+          <p>مصادر طبيعية متجددة باستمرار لا تنضب أبداً.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fa-solid fa-microchip" style="color:#fff;font-size:1.5rem"></i></div>
+          <h4>تطور تكنولوجي</h4>
+          <p>تحسن مستمر في كفاءة الإنتاج وانخفاض في التكاليف.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer fade-section">
+    <div class="container">
+      <p>© 2026 المستقبل الأخضر | جميع الحقوق محفوظة | مشروع تعليمي عن الطاقة البديلة</p>
+    </div>
+  </footer>
+
+  <script src="shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>استكشف الطاقة | المستقبل الأخضر</title>
+  <link rel="stylesheet" href="css.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <div id="progressBar"></div>
+  <button id="scrollTopBtn" title="للأعلى">↑</button>
+  <div class="overlay"></div>
+
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-text">المستقبل الأخضر<span>الطاقة البديلة</span></div>
+        </a>
+        <div class="nav-toggle">☰</div>
+        <nav class="nav">
+          <a href="index.html"      class="nav-link">الرئيسية</a>
+          <a href="about.html"      class="nav-link">استكشف الطاقة</a>
+          <a href="Egypt.html"      class="nav-link">الطاقة في مصر</a>
+          <a href="comparison.html" class="nav-link">مقارنة الطاقة</a>
+          <a href="services.html"   class="nav-link">لقاء المشرف</a>
+        </nav>
+        <div class="header-cta">
+          <a href="about.html" class="btn btn-primary">ابدأ الاستكشاف</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-grid-overlay"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <span class="hero-overline">⚡ رحلة في عالم القوة الخفية</span>
+          <h1>استكشاف <span>الطاقة النظيفة</span> المتجددة</h1>
+          <p class="hero-text">
+            الاعتماد على الطاقة المتجددة مثل الشمس والرياح والمياه يضمن بيئة نظيفة،
+            يقلل الانبعاثات الكربونية، ويوفر حلول طاقة مستدامة للأجيال القادمة.
+          </p>
+          <div class="hero-buttons">
+            <a href="#sources" class="btn btn-primary btn-lg">اكتشف المصادر</a>
+            <a href="comparison.html" class="btn btn-outline-light btn-lg">قارن الأنواع</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-svg-container">
+            <svg viewBox="0 0 460 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="460" height="360" rx="24" fill="#061A0E"/>
+              <!-- Background glow -->
+              <circle cx="230" cy="180" r="150" fill="rgba(46,125,50,0.06)"/>
+              <!-- Central atom / energy symbol -->
+              <circle cx="230" cy="180" r="40" fill="rgba(76,175,80,0.15)" stroke="#4CAF50" stroke-width="2"/>
+              <circle cx="230" cy="180" r="20" fill="rgba(76,175,80,0.3)"/>
+              <text x="230" y="188" text-anchor="middle" font-size="20" fill="#A5D6A7">⚡</text>
+              <!-- Orbit 1 - Solar -->
+              <ellipse cx="230" cy="180" rx="110" ry="55" stroke="rgba(249,168,37,0.25)" stroke-width="1.5" stroke-dasharray="5 3"/>
+              <circle cx="340" cy="180" r="20" fill="rgba(249,168,37,0.15)" stroke="#F9A825" stroke-width="1.5"/>
+              <text x="340" y="186" text-anchor="middle" font-size="16">☀️</text>
+              <!-- Orbit 2 - Wind -->
+              <ellipse cx="230" cy="180" rx="80" ry="110" stroke="rgba(100,181,246,0.25)" stroke-width="1.5" stroke-dasharray="5 3"/>
+              <circle cx="230" cy="70" r="20" fill="rgba(100,181,246,0.15)" stroke="#64B5F6" stroke-width="1.5"/>
+              <text x="230" y="77" text-anchor="middle" font-size="16">💨</text>
+              <!-- Orbit 3 - Water -->
+              <ellipse cx="230" cy="180" rx="140" ry="70" stroke="rgba(41,182,246,0.2)" stroke-width="1.5" stroke-dasharray="5 3"/>
+              <circle cx="90" cy="180" r="20" fill="rgba(41,182,246,0.15)" stroke="#29B6F6" stroke-width="1.5"/>
+              <text x="90" y="186" text-anchor="middle" font-size="16">💧</text>
+              <!-- Orbit 4 - Bio -->
+              <ellipse cx="230" cy="180" rx="100" ry="140" stroke="rgba(129,199,132,0.2)" stroke-width="1.5" stroke-dasharray="5 3"/>
+              <circle cx="230" cy="320" r="20" fill="rgba(129,199,132,0.15)" stroke="#81C784" stroke-width="1.5"/>
+              <text x="230" y="327" text-anchor="middle" font-size="16">🌿</text>
+              <!-- Labels -->
+              <text x="368" y="175" fill="#F9A825" font-size="9" font-family="sans-serif" opacity="0.8">الطاقة</text>
+              <text x="363" y="184" fill="#F9A825" font-size="9" font-family="sans-serif" opacity="0.8">الشمسية</text>
+              <text x="215" y="56" fill="#64B5F6" font-size="9" font-family="sans-serif" opacity="0.8">طاقة</text>
+              <text x="213" y="65" fill="#64B5F6" font-size="9" font-family="sans-serif" opacity="0.8">الرياح</text>
+              <text x="42" y="177" fill="#29B6F6" font-size="9" font-family="sans-serif" opacity="0.8">طاقة</text>
+              <text x="38" y="186" fill="#29B6F6" font-size="9" font-family="sans-serif" opacity="0.8">مائية</text>
+              <!-- Connection lines -->
+              <line x1="320" y1="180" x2="270" y2="180" stroke="#F9A825" stroke-width="1" stroke-dasharray="3 2" opacity="0.4"/>
+              <line x1="230" y1="90" x2="230" y2="140" stroke="#64B5F6" stroke-width="1" stroke-dasharray="3 2" opacity="0.4"/>
+              <line x1="110" y1="180" x2="190" y2="180" stroke="#29B6F6" stroke-width="1" stroke-dasharray="3 2" opacity="0.4"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOURCES -->
+  <section id="sources" class="section section-white fade-section">
+    <div class="container">
+      <div class="story-section">
+        <div class="story-image-wrap">
+          <!-- Detailed energy sources SVG -->
+          <svg viewBox="0 0 480 480" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:480px">
+            <rect width="480" height="480" rx="24" fill="linear-gradient(135deg,#E8F5E9,#C8E6C9)"/>
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#B3E5FC"/>
+                <stop offset="60%" stop-color="#E8F5E9"/>
+                <stop offset="100%" stop-color="#A5D6A7"/>
+              </linearGradient>
+            </defs>
+            <rect width="480" height="480" rx="24" fill="url(#skyGrad)"/>
+            <!-- Clouds -->
+            <ellipse cx="120" cy="80" rx="50" ry="25" fill="white" opacity="0.8"/>
+            <ellipse cx="100" cy="72" rx="35" ry="22" fill="white" opacity="0.9"/>
+            <ellipse cx="145" cy="72" rx="35" ry="20" fill="white" opacity="0.85"/>
+            <ellipse cx="350" cy="100" rx="45" ry="22" fill="white" opacity="0.7"/>
+            <ellipse cx="330" cy="93" rx="30" ry="18" fill="white" opacity="0.8"/>
+            <!-- Sun -->
+            <circle cx="380" cy="60" r="32" fill="#FDD835" opacity="0.9"/>
+            <circle cx="380" cy="60" r="22" fill="#FFEE58"/>
+            <!-- Ground -->
+            <path d="M0 320 Q120 290 240 310 Q360 330 480 300 L480 480 L0 480Z" fill="#558B2F" opacity="0.9"/>
+            <path d="M0 360 Q120 340 240 355 Q360 370 480 350 L480 480 L0 480Z" fill="#388E3C"/>
+            <!-- Solar Panel Array -->
+            <rect x="30" y="260" width="160" height="90" rx="6" fill="#37474F" transform="rotate(-5 110 305)"/>
+            <g transform="rotate(-5 110 305)">
+              <rect x="36" y="266" width="35" height="22" rx="2" fill="#1565C0"/>
+              <rect x="76" y="266" width="35" height="22" rx="2" fill="#1976D2"/>
+              <rect x="116" y="266" width="35" height="22" rx="2" fill="#1565C0"/>
+              <rect x="156" y="266" width="25" height="22" rx="2" fill="#1976D2"/>
+              <rect x="36" y="293" width="35" height="22" rx="2" fill="#1976D2"/>
+              <rect x="76" y="293" width="35" height="22" rx="2" fill="#1565C0"/>
+              <rect x="116" y="293" width="35" height="22" rx="2" fill="#1976D2"/>
+              <rect x="156" y="293" width="25" height="22" rx="2" fill="#1565C0"/>
+              <rect x="36" y="320" width="35" height="22" rx="2" fill="#1565C0"/>
+              <rect x="76" y="320" width="35" height="22" rx="2" fill="#1976D2"/>
+              <rect x="116" y="320" width="35" height="22" rx="2" fill="#1565C0"/>
+              <rect x="156" y="320" width="25" height="22" rx="2" fill="#1976D2"/>
+            </g>
+            <rect x="100" y="348" width="10" height="30" rx="3" fill="#5D4037"/>
+            <!-- Wind turbines -->
+            <line x1="300" y1="340" x2="300" y2="120" stroke="#546E7A" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="300" cy="120" r="8" fill="#78909C"/>
+            <ellipse cx="300" cy="80" rx="6" ry="38" fill="#B0BEC5" opacity="0.9" transform="rotate(0 300 120)"/>
+            <ellipse cx="300" cy="80" rx="6" ry="38" fill="#B0BEC5" opacity="0.9" transform="rotate(120 300 120)"/>
+            <ellipse cx="300" cy="80" rx="6" ry="38" fill="#B0BEC5" opacity="0.9" transform="rotate(240 300 120)"/>
+            <line x1="380" y1="330" x2="380" y2="160" stroke="#546E7A" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="380" cy="160" r="6" fill="#78909C"/>
+            <ellipse cx="380" cy="128" rx="5" ry="30" fill="#B0BEC5" opacity="0.8" transform="rotate(60 380 160)"/>
+            <ellipse cx="380" cy="128" rx="5" ry="30" fill="#B0BEC5" opacity="0.8" transform="rotate(180 380 160)"/>
+            <ellipse cx="380" cy="128" rx="5" ry="30" fill="#B0BEC5" opacity="0.8" transform="rotate(300 380 160)"/>
+            <!-- River / Water -->
+            <path d="M0 420 Q80 408 160 418 Q240 428 320 415 Q400 402 480 418 L480 480 L0 480Z" fill="#29B6F6" opacity="0.7"/>
+            <path d="M0 440 Q100 428 200 440 Q300 452 400 438 L480 440 L480 480 L0 480Z" fill="#0288D1" opacity="0.6"/>
+            <!-- Dam -->
+            <rect x="195" y="370" width="90" height="70" rx="4" fill="#78909C"/>
+            <rect x="200" y="375" width="80" height="60" rx="3" fill="#90A4AE"/>
+            <!-- Trees -->
+            <ellipse cx="450" cy="300" rx="22" ry="30" fill="#2E7D32" opacity="0.9"/>
+            <rect x="446" y="326" width="8" height="18" rx="2" fill="#5D4037"/>
+            <ellipse cx="430" cy="308" rx="18" ry="24" fill="#388E3C" opacity="0.8"/>
+            <!-- Birds -->
+            <path d="M200 140 Q205 135 210 140" stroke="#546E7A" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M220 150 Q225 145 230 150" stroke="#546E7A" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </svg>
+          <div class="story-badge">
+            <strong>6</strong>
+            <span>مصادر نظيفة</span>
+          </div>
+        </div>
+        <div class="story-content">
+          <h2>مصادر قوتنا المستدامة</h2>
+          <p>نحن نستمد طاقتنا من الطبيعة لنضمن مستقبلاً أنظف. تتعدد مصادر الطاقة المتجددة التي نركز على استكشافها:</p>
+          <ul class="story-list">
+            <li><span class="dot"></span><div><b>الطاقة الشمسية:</b> تسخير أشعة الشمس وتحويلها إلى كهرباء عبر الألواح المتطورة.</div></li>
+            <li><span class="dot"></span><div><b>طاقة الرياح:</b> الاستفادة من قوة التيارات الهوائية لتحريك التوربينات العملاقة.</div></li>
+            <li><span class="dot"></span><div><b>الطاقة الكهرومائية:</b> توليد الطاقة من تدفق المياه في السدود والشلالات.</div></li>
+            <li><span class="dot"></span><div><b>الطاقة الحيوية:</b> إعادة تدوير المواد العضوية لإنتاج وقود صديق للبيئة.</div></li>
+            <li><span class="dot"></span><div><b>طاقة المد والجزر:</b> استغلال قوة البحار والمحيطات كمصدر طاقة لا ينضب.</div></li>
+            <li><span class="dot"></span><div><b>الطاقة الحرارية الجوفية:</b> استخراج الدفء الطبيعي من باطن الأرض.</div></li>
+          </ul>
+          <a href="comparison.html" class="btn btn-primary">قارن بين المصادر</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="section section-cream fade-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="overline">رؤيتنا للمستقبل الأخضر</span>
+        <h2>كيف نصنع الفرق لكوكبنا؟</h2>
+        <p>"نؤمن بأن الانتقال إلى الطاقة النظيفة ليس مجرد خيار تقني، بل هو التزام أخلاقي تجاه الأرض."</p>
+      </div>
+      <div class="philosophy-grid">
+        <div class="philosophy-card">
+          <div class="philosophy-icon"><i class="fa-solid fa-tree" style="color:white;font-size:1.5rem"></i></div>
+          <h3>حماية البيئة</h3>
+          <p>نهدف إلى تقليل الانبعاثات الضارة ومكافحة التغير المناخي من خلال الاعتماد الكلي على مصادر طاقة صديقة للبيئة.</p>
+        </div>
+        <div class="philosophy-card">
+          <div class="philosophy-icon"><i class="fa-solid fa-recycle" style="color:white;font-size:1.5rem"></i></div>
+          <h3>استدامة الموارد</h3>
+          <p>نسعى لاستخدام الموارد الطبيعية بشكل مستدام مع الحفاظ على البيئة وتعزيز الاستدامة للأجيال القادمة.</p>
+        </div>
+        <div class="philosophy-card">
+          <div class="philosophy-icon"><i class="fa-regular fa-lightbulb" style="color:white;font-size:1.5rem"></i></div>
+          <h3>وعي مجتمعي</h3>
+          <p>نبني وعياً مجتمعياً حول أهمية الطاقة المتجددة، وتعزيز الوعي البيئي لدى المجتمعات المحلية والعالمية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer fade-section">
+    <div class="container">
+      <p>© 2026 المستقبل الأخضر | جميع الحقوق محفوظة | مشروع تعليمي عن الطاقة البديلة</p>
+    </div>
+  </footer>
+
+  <script src="shared.js"></script>
+</body>
+</html>
